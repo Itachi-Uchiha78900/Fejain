@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="one">Fejo 💕 Jain</h1>
+        <button onclick="art()">Click me 🫵</button>
+     <script>
+        let click=0
+        function art(){
+            click++
+            if (click===1)
+                {
+                    message()
+                }
+            else if(click===2)
+            {
+                message2()
+            }
+        }
+        function message()
+        {
+            const student=document.getElementById("one")
+            student.textContent="Welcome to FeJain 🏠"
+            student.style.color="pink"
+        }
+        function message2()
+        {
+            const student=document.getElementById("one")
+            student.textContent="Come in 🧑‍🤝‍🧑"
+            student.style.color="red"
+        }
+     </script>
+</body>
+</html>
